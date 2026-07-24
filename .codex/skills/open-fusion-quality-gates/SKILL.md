@@ -17,6 +17,8 @@ Before finalizing a change, inspect:
 
 Use this skill together with `open-fusion-code-quality` when reviewing design risks.
 
+For merge readiness and regression verification, also apply `.cursor-plugin/agents/quality-assurance.md`, including the PR #1 regression test matrix.
+
 ## Minimum Gate
 
 A change should not be considered done until these are true or explicitly reported as not runnable:

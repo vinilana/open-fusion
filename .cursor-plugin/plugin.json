@@ -1,0 +1,17 @@
+{
+  "name": "open-fusion",
+  "displayName": "Open Fusion",
+  "version": "1.0.0",
+  "description": "Agent context for the Open Fusion LLM gateway: code review and quality assurance subagents.",
+  "author": {
+    "name": "Open Fusion"
+  },
+  "license": "MIT",
+  "keywords": [
+    "open-fusion",
+    "llm-gateway",
+    "code-review",
+    "quality-assurance"
+  ],
+  "agents": "./agents/"
+}

@@ -2,6 +2,10 @@
 
 Branch de resolucao: `fix/address-specs-prs-comments`
 
+## Prevencao de regressao
+
+Os subagents `.cursor-plugin/agents/code-review.md` e `.cursor-plugin/agents/quality-assurance.md` incorporam os achados desta auditoria e da PR #1 para bloquear reintroducao dos mesmos problemas em reviews e verificacoes de QA futuras.
+
 ## Resumo
 
 Foram reavaliados os comentarios de review das PRs 1, 2, 3, 4, 5 e 6 para separar pontos ja resolvidos por PRs posteriores de pontos ainda relevantes nesta branch.
