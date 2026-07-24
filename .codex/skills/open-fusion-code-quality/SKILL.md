@@ -16,6 +16,8 @@ Before judging design, read the relevant spec and ADR. For core architecture, re
 
 Use this skill with `open-fusion-tdd-cycle` for implementation changes.
 
+For PR/diff reviews, also apply `.cursor-plugin/agents/code-review.md`, especially the PR #1 regression catalog (hard-coded secrets, non-finite numeric validation, missing payload limits, duplicated domain types).
+
 ## Design Principles
 
 Apply SOLID pragmatically:

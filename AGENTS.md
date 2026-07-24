@@ -53,6 +53,15 @@ Use as skills em `.codex/skills` quando o trabalho tocar seus dominios:
 
 Quando uma skill local for usada, leia o `SKILL.md` inteiro antes de agir.
 
+## Subagents Locais
+
+Para revisao de codigo e garantia de qualidade antes de merge, use os subagents versionados em `.cursor-plugin/agents/`:
+
+- `code-review`: revisao de diffs/PRs contra specs, ADRs, limites arquiteturais e o catalogo de regressoes da PR #1 (`docs/review-comments-audit-prs-1-6.md`).
+- `quality-assurance`: verificacao de testes, quality gates e cobertura de regressao antes de considerar uma mudanca pronta.
+
+Leia o arquivo completo do subagent antes de agir. Combine com as skills `open-fusion-code-quality`, `open-fusion-quality-gates` e `open-fusion-test-strategy`.
+
 ## TDD Obrigatorio
 
 Trabalhe orientado a testes para qualquer mudanca de comportamento:
